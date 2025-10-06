@@ -1,0 +1,71 @@
+.myContainer {
+  padding: 15px;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.mytable {
+  border-collapse: collapse;
+}
+
+.cell {
+  border: 1px solid #999;
+  padding: 0;
+}
+
+.same-row,
+.same-col,
+.same-box {
+  background-color: #e6f0ff;
+}
+
+/* Vertical block borders */
+.cell:nth-child(3n) {
+  border-right: 3px solid #333;
+}
+
+.cell:nth-child(1) {
+  border-left: 3px solid #333;
+}
+
+/* Horizontal block borders */
+tr:nth-child(3n) .cell {
+  border-bottom: 3px solid #333;
+}
+
+tr:nth-child(1) .cell {
+  border-top: 3px solid #333;
+}
+
+.myInput {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  font-size: 23px;
+  border: none;
+  background-color: inherit;
+  color: #000;
+  cursor: default;
+}
+
+.myInput.selected {
+  background-color: #a3d2ff; /* light blue */
+}
+
+.myInput.highlight {
+  background-color: #ffff99; /* light yellow */
+}
+
+.myInput:focus {
+  caret-color: transparent;
+  background-color: #78b1eb;
+}
+
+.green {
+  background-color: #a6f1a6 !important;
+  transition: background-color 0.3s ease;
+}
+
+.prefilled .myInput {
+  color: red;
+}

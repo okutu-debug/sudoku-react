@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "module": "esnext", // modern modules for Vite
+    "moduleResolution": "bundler", // lets TS resolve npm packages like classnames
+    "jsx": "react-jsx", // correct JSX transform for React 17+
+    "esModuleInterop": true, // allows default imports from CommonJS modules
+    "skipLibCheck": true, // speed up builds, ignore d.ts conflicts
+    "forceConsistentCasingInFileNames": true,
+    "strict": true // optional: recommended for better TS safety
+  }
+}
